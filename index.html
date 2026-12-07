@@ -271,7 +271,7 @@ function savedNames() {
     const s = JSON.parse(localStorage.getItem("cap-ven-names") || "null");
     if (Array.isArray(s) && s.length === 2) return s;
   } catch (e) {}
-  return ["Nacho", "Daniela"];
+  return ["", ""];
 }
 function saveNames() {
   try { localStorage.setItem("cap-ven-names", JSON.stringify(state.names)); } catch (e) {}
@@ -310,8 +310,8 @@ function renderHome() {
       </div>
     </div>
     <div class="fields ${two ? "" : "solo"}">
-      <div class="field"><label for="n0">${two ? "Jugador 1" : "Tu nombre"}</label><input id="n0" data-a="name" data-v="0" value="${esc(state.names[0])}" maxlength="16" autocomplete="off"></div>
-      ${two ? `<div class="field"><label for="n1">Jugador 2</label><input id="n1" data-a="name" data-v="1" value="${esc(state.names[1])}" maxlength="16" autocomplete="off"></div>` : ""}
+      <div class="field"><label for="n0">${two ? "Jugador 1" : "Tu nombre"}</label><input id="n0" data-a="name" data-v="0" placeholder="Jugador 1" value="${esc(state.names[0])}" maxlength="16" autocomplete="off"></div>
+      ${two ? `<div class="field"><label for="n1">Jugador 2</label><input id="n1" data-a="name" data-v="1" placeholder="Jugador 2" value="${esc(state.names[1])}" maxlength="16" autocomplete="off"></div>` : ""}
     </div>
     <button type="button" class="btn" data-a="start">Empezar</button>
     <p class="rules">${state.level === "hard" ? "Difícil: 5 opciones, con ciudades reales del mismo estado que no son la capital. Nada de descartar por eliminación." : "Normal: 4 opciones, con otras capitales como distractores."}</p>
