@@ -114,6 +114,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .btn { border: 0; border-radius: 12px; padding: 15px 20px; font-weight: 700; font-size: 17px; background: var(--accent); color: var(--on-accent); min-height: 54px; }
 .btn:active { transform: translateY(1px); }
 .btn.ghost { background: transparent; border: 2px solid var(--line); color: var(--ink); }
+.back { display: block; text-align: center; margin: 10px 0 0; padding: 12px; font-size: 13px; color: var(--muted); text-decoration: none; }
+.back:hover, .back:focus-visible { color: var(--ink); text-decoration: underline; }
 .rules { margin: 0; font-size: 14px; color: var(--muted); }
 
 /* Marcador */
@@ -316,7 +318,8 @@ function renderHome() {
     <button type="button" class="btn" data-a="start">Empezar</button>
     <p class="rules">${state.level === "hard" ? "Difícil: 5 opciones, con ciudades reales del mismo estado que no son la capital. Nada de descartar por eliminación." : "Normal: 4 opciones, con otras capitales como distractores."}</p>
     <p class="rules">${two ? "Las preguntas se alternan: 12 para cada uno. Gana quien acierte más. Pasen el teléfono o la pantalla en cada turno." : "24 preguntas. Al final puedes repasar solo las que fallaste."}</p>
-  </section>`;
+  </section>
+  <a class="back" href="https://nachoh23-lgtm.github.io/">← Ignacio Hernández</a>`;
 }
 
 function renderScores() {
@@ -395,7 +398,8 @@ function renderEnd() {
       ${state.missed.length ? `<button type="button" class="btn" data-a="review">Repasar los ${state.missed.length} fallos</button>` : ""}
       <button type="button" class="btn ${state.missed.length ? "ghost" : ""}" data-a="again">Jugar otra vez</button>
     </div>
-  </section>`;
+  </section>
+  <a class="back" href="https://nachoh23-lgtm.github.io/">← Ignacio Hernández</a>`;
 }
 
 function render() {
