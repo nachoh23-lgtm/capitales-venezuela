@@ -137,7 +137,6 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .state { font-family: var(--display); font-weight: 800; font-size: clamp(28px, 8.5vw, 44px); line-height: 1.1; margin: 4px 0 0; text-wrap: balance; overflow-wrap: anywhere; }
 .note { font-size: 14px; color: var(--muted); margin: 0; }
 .opts { display: grid; gap: 10px; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 520px) { .opts { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 .opt { display: flex; align-items: center; gap: 12px; text-align: left; background: var(--bg); border: 2px solid var(--line); border-radius: 12px; padding: 12px 14px; min-height: 58px; font-weight: 600; font-size: 17px; }
 .opt:hover:not(:disabled) { border-color: var(--blue); }
 .opt .k { flex: none; width: 26px; height: 26px; border-radius: 7px; background: var(--surface); border: 1px solid var(--line); display: grid; place-items: center; font-size: 13px; font-weight: 700; color: var(--muted); }
